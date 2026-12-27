@@ -81,17 +81,17 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 
 ### AI search visibility (AEO)
 
+- [Semrush](https://www.semrush.com): Tracks how a brand shows up in AI search answers, alongside keyword research, rank tracking and backlink data. Interfaces: web, api. Pricing: paid. Kind: data. Used by 7 agents.
 - [Perplexity Sonar API](https://docs.perplexity.ai): API for answers grounded in live web search, returned with source citations. Interfaces: api. Pricing: paid. Kind: data.
-- [Semrush](https://www.semrush.com): Tracks how a brand shows up in AI search answers, alongside keyword research, rank tracking and backlink data. Interfaces: web, api. Pricing: paid. Kind: data.
 
 ### Attribution & product analytics
 
-- [PostHog](https://posthog.com): Open-source product analytics: events, funnels, session replay, feature flags and experiments. Self-hostable or cloud. Interfaces: web, api, sdk, mcp. Pricing: freemium. MCP: https://mcp.posthog.com/mcp. Kind: data. Used by 3 agents.
+- [PostHog](https://posthog.com): Open-source product analytics: events, funnels, session replay, feature flags and experiments. Self-hostable or cloud. Interfaces: web, api, sdk, mcp. Pricing: freemium. MCP: https://mcp.posthog.com/mcp. Kind: data. Used by 14 agents.
 
 ### Billing, credits & paywalls
 
+- [Stripe](https://stripe.com): Payments API with Checkout, subscriptions, invoicing and a customer billing portal. Interfaces: api, sdk, cli, mcp. Pricing: paid. MCP: https://mcp.stripe.com. Used by 11 agents.
 - [Autumn](https://useautumn.com): Billing layer on Stripe. Plans, credits and usage limits are defined in a config file; it tracks usage and keeps payments and webhooks in sync. Interfaces: api, sdk, cli. Pricing: freemium.
-- [Stripe](https://stripe.com): Payments API with Checkout, subscriptions, invoicing and a customer billing portal. Interfaces: api, sdk, cli, mcp. Pricing: paid. MCP: https://mcp.stripe.com.
 
 ### Bing & AI-search indexing
 
@@ -104,7 +104,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 
 ### Competitor & market research
 
-- [Exa](https://exa.ai): Web search API built for AI agents. Semantic search over the web, with page contents and structured results returned. Interfaces: api, sdk, mcp. Pricing: freemium. MCP: https://mcp.exa.ai/mcp. Kind: data.
+- [Exa](https://exa.ai): Web search API built for AI agents. Semantic search over the web, with page contents and structured results returned. Interfaces: api, sdk, mcp. Pricing: freemium. MCP: https://mcp.exa.ai/mcp. Kind: data. Used by 17 agents.
 
 ### Creative strategy
 
@@ -125,7 +125,7 @@ set up "get cited in AI search" - https://marketingengineering.dev/setups/aeo.md
 
 ### Screenshots & browser automation
 
-- [Playwright](https://playwright.dev): Browser automation library for Chromium, Firefox and WebKit. Drives pages, takes screenshots, runs end-to-end tests. Node, Python, Java and .NET. Interfaces: sdk, cli. Pricing: open-source.
+- [Playwright](https://playwright.dev): Browser automation library for Chromium, Firefox and WebKit. Drives pages, takes screenshots, runs end-to-end tests. Node, Python, Java and .NET. Interfaces: sdk, cli. Pricing: open-source. Used by 17 agents.
 
 ### TikTok, Instagram & YouTube data
 

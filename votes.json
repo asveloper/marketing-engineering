@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26",
-  "voters": 5,
+  "updated": "2026-12-27",
+  "voters": 64,
   "tools": {
     "autumn": {
       "score": 2,
@@ -11,8 +11,8 @@
       "voters": 4
     },
     "exa": {
-      "score": 2,
-      "voters": 1
+      "score": 50,
+      "voters": 17
     },
     "gemini-api": {
       "score": 2,
@@ -23,20 +23,20 @@
       "voters": 1
     },
     "indexnow": {
-      "score": 1,
-      "voters": 1
+      "score": 1.5,
+      "voters": 2
     },
     "perplexity-sonar-api": {
       "score": 1,
       "voters": 1
     },
     "playwright": {
-      "score": 1.5,
-      "voters": 2
+      "score": 9,
+      "voters": 17
     },
     "posthog": {
-      "score": 6.5,
-      "voters": 3
+      "score": 37,
+      "voters": 14
     },
     "product-hunt": {
       "score": 0.5,
@@ -55,12 +55,12 @@
       "voters": 1
     },
     "semrush": {
-      "score": 0.5,
-      "voters": 1
+      "score": 3.5,
+      "voters": 7
     },
     "stripe": {
-      "score": 2,
-      "voters": 1
+      "score": 7,
+      "voters": 11
     }
   },
   "setups": {
